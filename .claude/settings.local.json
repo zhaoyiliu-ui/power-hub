@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vue-tsc *)",
+      "Bash(npx vite *)",
+      "Bash(xxd -l 100 \"C:/Users/Lenovo/Desktop/作业/src/views/chargingstation/Revenue.vue\")",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -sL \"https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json\" -o \"C:/Users/Lenovo/Desktop/作业/src/assets/china.json\")",
+      "Bash(where ollama *)",
+      "Bash(winget install *)",
+      "Bash(curl -s --max-time 5 \"https://api.deepseek.com/v1/models\" -H \"Authorization: Bearer test\")",
+      "Bash(npm install *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git config *)"
+    ]
+  }
+}
